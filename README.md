@@ -2,7 +2,8 @@
 
 A gesture-free coin-to-fullscreen morph — tap a coin in a scrollable list and it springs into a floating, centered detail view, then squashes back into place on close.
 
-<img width="1280" height="720" alt="coin-morph-preview" src="PLACEHOLDER_GIF_URL" />
+<img width="1280" height="720" alt="km_20260719_1080p_30f_20260719_181357-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/0e20ddf3-7b8a-4141-bb32-2b9ce320601c" />
+
 
 ---
 
@@ -68,9 +69,18 @@ export function MarketScreen() {
 
 ## Preview
 
-**coin-morph-preview.mp4**
 
-PLACEHOLDER_VIDEO_URL
+
+
+
+
+https://github.com/user-attachments/assets/8b4a715e-f14b-4e4a-bcb7-33afb9a8b4ca
+
+
+
+
+
+
 
 ---
 
